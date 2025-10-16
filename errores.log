@@ -1,0 +1,20 @@
+{"level":"error","message":"No se pudo acceder a: / en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payments en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payment en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payments en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payments en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /favicon.ico en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /process-payment/67cfda7095090000f6e1beb3 en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /process-payment/67cfda7095090000f6e1beb3 en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payments/payment/api/payments/process-payment/67cfdad795090000f6e1beb8 en el servidor."}
+{"level":"error","message":"No se pudo acceder a: /api/payments/67cfda7095090000f6e1beb3 en el servidor."}
+{"level":"error","message":"Payment validation failed: amount: Cast to Number failed for value \"{ amount: 300, currency: 'MXN' }\" (type Object) at path \"amount\""}
+{"level":"error","message":"Payment validation failed: amount: Cast to Number failed for value \"{ amount: 300, currency: 'MXN' }\" (type Object) at path \"amount\""}
+{"level":"error","message":"Payment validation failed: amount: Cast to Number failed for value \"{ amount: 300, currency: 'MXN' }\" (type Object) at path \"amount\""}
+{"level":"error","message":"Payment validation failed: amount: Cast to Number failed for value \"{ amount: 300, currency: 'MXN' }\" (type Object) at path \"amount\""}
+{"level":"error","message":"El monto debe ser mayor a cero"}
+{"level":"error","message":"Payment validation failed: amount: Cast to Number failed for value \"{ amount: 500, currency: 'MXN' }\" (type Object) at path \"amount\""}
+{"level":"error","message":"Cast to ObjectId failed for value \"${payment._id}\" (type string) at path \"_id\" for model \"Payment\""}
+{"level":"error","message":"Cast to ObjectId failed for value \"${payment._id}\" (type string) at path \"_id\" for model \"Payment\""}
+{"level":"error","message":"No se pudo acceder a: /favicon.ico en el servidor."}
+{"level":"error","message":"Cast to ObjectId failed for value \"${payment._id}\" (type string) at path \"_id\" for model \"Payment\""}
